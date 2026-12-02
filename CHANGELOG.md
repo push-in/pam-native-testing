@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 - 2026-12-02
+
+- Documentation links point to https://pamphp.com. No code changes.
+
 ## 0.4.0 - 2026-12-02
 
 - Require PAM Native `^1.0`. 0.3.x still declared `^0.8.0`, so Composer could
