@@ -57,7 +57,7 @@ Responses can be immediate or deferred (`DispatchMode::Deferred`, then `flushOne
 
 | Platform | Support | Notes |
 | --- | --- | --- |
-| PAM Native | `^0.8 \|\| ^0.9 \|\| ^0.10 \|\| ^1.0` | From `composer.json` |
+| PAM Native | `^1.0` | From `composer.json`; CI tests the lowest (1.0) and latest 1.x releases |
 | PHP | 8.5+ | Runs anywhere PHP runs: CI, desktop, device |
 | Android / iOS | Captured RGBA frames | Visual checks take pixels captured by the platform; no native code in this package |
 

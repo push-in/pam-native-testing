@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 - 2026-12-02
+
+- Require PAM Native `^1.0`. 0.3.x still declared `^0.8.0`, so Composer could
+  not install it next to the current 1.x SDK and fell back to 0.2.1, which has
+  no visual certification.
+- Verified with no API changes against PAM Native 1.0.0 and 1.54.16.
+- CI now tests both the lowest and the latest allowed PAM Native release.
+
 ## 0.3.1 - 2026-08-24
 
 - Document the canonical Composer installation and removal workflow.
