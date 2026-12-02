@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-native-testing",
     "description": "Deterministic bridge fakes and assertions for PAM Native applications and plugins.",
+    "homepage": "https://pamphp.com/packages/native-testing/",
+    "support": {
+        "docs": "https://pamphp.com/packages/native-testing/"
+    },
     "type": "library",
     "license": "Apache-2.0",
     "require": {
